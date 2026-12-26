@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.bak
+*.dll
+*.exe
+_qiniu_kodo_config.txt
+orc/ai/*_config.txt
+logs/
+.DS_Store
+cdrai-ajie-v1.27-full.zip
