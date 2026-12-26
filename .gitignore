@@ -8,3 +8,4 @@ orc/ai/*_config.txt
 logs/
 .DS_Store
 cdrai-ajie-v1.27-full.zip
+src/plugins/cloud-market/out/

@@ -67,7 +67,14 @@
 | 生产与标签 | 巡边切割SMC、对齐排版·巡边切割（一体化合并版）、编号圆、新建方框、3d建模 |
 | 色彩与图像 | 色彩补偿助手（印刷校色多轮迭代）、一键PS（PS 保存自动同步回 CDR）、离线OCR（本地 PaddleOCR 坐标还原）、透视矫正、查找颜色 |
 | 文字与文本 | 文本深度处理（属性复制粘贴、美术字↔段落互转、合并文本、中英文字体统一） |
-| 生态与协作 | 插件导入、插件管家、互传（局域网发文件）、插件局域网同步、七牛插件上传器/下载器（云端插件市场） |
+| 生态与协作 | 插件导入、插件管家、互传（局域网发文件）、插件局域网同步、🌐 cdrai.top 云端插件市场（官方新版下载器） |
+
+### 🌐 官方云端插件市场（新版 v2.0.2，已替代旧七牛下载器）
+- 插件源码：[src/plugins/cloud-market/](src/plugins/cloud-market/)（`market_xaml.xml` + `market_code.cs` + 独立编译脚本 `build_plugin.py`）
+- 成品 JSON：`plugins/20261226_180000_000001_云端插件市场.json`（可直接拖入阿杰「插件导入」或放入 `orc/ai`）
+- 市场接口：`https://cdrai.top/market/index.json`（内置 22 个云端插件，主源 `cdrai.top`，失败自动切 Azure 官方镜像）
+- 特性：一键安装约 1.5 秒免重启进工具栏、SHA256 校验、本地版本比对、右侧 .md 说明书实时预览、更新自动备份、移除进备份目录不硬删。
+- 自行编译：`python src/plugins/cloud-market/build_plugin.py`（生成 `out/云端插件市场.json`）
 
 > 🔐 **密钥安全说明**：开源仓库与发布包中的七牛插件上传器已清空硬编码的 `DefaultAk` / `DefaultSk`，不再附带任何私人云配置。如需使用上传功能，请在插件面板中填写你自己的七牛云密钥。
 
@@ -80,8 +87,9 @@ ajie-cdr/
 ├── knowledge-base/      # AI 写插件核心知识库 + 机械直角暗黑钛金皮肤图标要点
 ├── src/
 │   ├── runtime/         # ajie.dll 源码（AjieRuntime.cs / AjieSdk.cs / AjieProgress.cs + build_ajie.py）
-│   └── host/            # AjieHost.dll 源码（HostControl / PluginEditor / SettingsWindow 等 + build_host.py）
-├── plugins/             # 23 个开箱即用插件 JSON（形态 A 三键裸 JSON）
+│   ├── host/            # AjieHost.dll 源码（HostControl / PluginEditor / SettingsWindow 等 + build_host.py）
+│   └── plugins/cloud-market/ # 官方云端市场下载器源码（market_xaml.xml / market_code.cs / build_plugin.py）
+├── plugins/             # 23 个内置插件 + 云端市场下载器 JSON（形态 A 三键裸 JSON）
 │   └── docs/            # 每个插件的 Markdown 使用说明
 └── tools/
     └── deploy_local.py  # 编译后自动探测并部署 DLL 到本机 Addons\ajie
