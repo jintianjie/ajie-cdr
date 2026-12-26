@@ -18,6 +18,18 @@
 
 ---
 
+## 💿 直接下载安装包（推荐）
+
+不用编译、不用配置环境，直接到 **[GitHub Releases 页面](https://github.com/jintianjie/ajie-cdr/releases/tag/v1.27)** 下载：
+
+- **一键安装器**：`cdrai-ajie-v1.27-setup.exe`（双击自动安装到 CDR）
+- **完整绿色包**：`cdrai-ajie-v1.27-full.zip`（含运行时 + 宿主 + 23 款插件，解压到 `Programs64\Addons`）
+- **AI 知识库**：`ajie-knowledge-base.md`（丢给任意聊天 AI 即可开始写插件）
+
+> 以上发布包均已移除个人云存储密钥，可放心下载与分发。也可以直接访问官网 **[cdrai.top](https://cdrai.top)** 下载。
+
+---
+
 ## ✨ 为什么它能做到「不懂代码也能写插件」？
 
 传统 CorelDRAW 插件需要 Visual Studio、COM 互操作、签名与注册、复杂的 VGCore 对象模型知识，门槛极高。
